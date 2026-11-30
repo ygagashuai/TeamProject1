@@ -91,7 +91,7 @@ public class PlayerController : MonoBehaviour
 
         AbilityText.text = "Shoot Ability :" + ShootAbility;
 
-        Debug.Log(level);
+        Debug.Log(IsJump);
 
 
         if (Mode == CM.Base)//Checks if player is in no forms, then changes values accordingly
@@ -173,7 +173,7 @@ public class PlayerController : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpH);
             DoubleJump -= 1;
-            PlayerAnim.SetBool("PlayerJump",IsJump);
+            PlayerAnim.Play("PlayerJump");
             
             
             if (DoubleJump == 0)//after two jum, jump become false
