@@ -408,7 +408,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -222.7, y: -63.800003}
+  m_AnchoredPosition: {x: -222.70001, y: -63.800003}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &161780309
@@ -2993,7 +2993,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -223.3, y: -13.800003}
+  m_AnchoredPosition: {x: -223.29999, y: -13.800003}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &953081614
@@ -11346,6 +11346,10 @@ PrefabInstance:
       propertyPath: cam
       value: 
       objectReference: {fileID: 2032608776}
+    - target: {fileID: 7610683256481002374, guid: aada99eb02fb6ae4b949c94c6c632e0a, type: 3}
+      propertyPath: speed
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7610683256481002374, guid: aada99eb02fb6ae4b949c94c6c632e0a, type: 3}
       propertyPath: DashText
       value: 

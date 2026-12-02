@@ -22,7 +22,8 @@ public class PlayerController : MonoBehaviour
     public float dirx = 0f;
     private float leftDirection = -1f;
     private float rightDirection = 1f;
-    public float speed = 5f;//speed for player
+    public float speed = 0f;//speed for player
+    private float snapMovementSpeed = 10f;
     public float knockbackForce = 8f;
     public bool knockedBack = false;
     public float jumpH = 5f;//jump high
@@ -93,10 +94,29 @@ public class PlayerController : MonoBehaviour
 
         Debug.Log(IsJump);
 
+        Debug.Log(speed);
+
+        if (Input.GetKey(KeyCode.RightArrow))
+        {
+            speed += snapMovementSpeed * Time.deltaTime;
+            if (speed >= 5f){
+                speed = 5f;
+            }
+        }
+        
+        if (Input.GetKey(KeyCode.LeftArrow)){
+            speed += snapMovementSpeed * Time.deltaTime;
+            if (speed >= 5f){
+                speed = 5f;
+            }
+        }
+
+        if (dirx == 0){
+            speed = 0f;
+        }
 
         if (Mode == CM.Base)//Checks if player is in no forms, then changes values accordingly
         {
-            speed = 5f;
             jumpH = 5f;
             rb.gravityScale = 1f;
             DashDis = 15f;
