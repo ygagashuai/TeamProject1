@@ -113,7 +113,7 @@ public class PlayerController : MonoBehaviour
         }
 
         if (dirx == 0){
-            speed = speed -= 1f * Time.deltaTime;
+            speed = 0f;
             rb.linearVelocityX = speed;
         }
 
