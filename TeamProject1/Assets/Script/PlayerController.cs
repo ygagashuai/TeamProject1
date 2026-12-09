@@ -34,6 +34,8 @@ public class PlayerController : MonoBehaviour
     bool dashing = false;
     private bool IsRun;
     private bool IsJump;
+    private float defaultDogSpeed = 5f;
+    private float accelerationSpeed = 7f;
     private Animator PlayerAnim;
 
     [Header("Health Settings")]
@@ -97,26 +99,6 @@ public class PlayerController : MonoBehaviour
 
         Debug.Log(speed);
 
-        if (Input.GetKey(KeyCode.RightArrow))
-        {
-
-            rb.linearVelocityX = 1f;
-            speed += rb.linearVelocityX * snapMovementSpeed * Time.deltaTime;
-            SpeedCheck(5f);
-        }
-        
-        if (Input.GetKey(KeyCode.LeftArrow))
-        {
-            rb.linearVelocityX = 1f;
-            speed += rb.linearVelocityX * snapMovementSpeed * Time.deltaTime;
-            SpeedCheck(5f);
-        }
-
-        if (dirx == 0){
-            speed = 0f;
-            rb.linearVelocityX = speed;
-        }
-
         if (Mode == CM.Base)//Checks if player is in no forms, then changes values accordingly
         {
             jumpH = 5f;
@@ -160,8 +142,16 @@ public class PlayerController : MonoBehaviour
 
         if (!dashing && !knockedBack)//player move when not dash and knockbak
         {
-            rb.linearVelocity = new Vector2(dirx * speed, rb.linearVelocity.y);
+            speed += accelerationSpeed * Time.deltaTime; // applies speed by accelerating speed
+            SpeedCheck(defaultDogSpeed);// checks if speed goes over its default value and keeps it there
+            rb.linearVelocity = new Vector2(dirx * speed, rb.linearVelocity.y); //assigns speed to rigidbody and moves dog
+
+            if (dirx == 0) // if not moving dog stops immediately
+            {
+                speed = 0f;
+            }
         }
+
         if (DogTimer >= 0f) //Timer until the dog form ends.
         {
             DogTimer -= Time.deltaTime;
