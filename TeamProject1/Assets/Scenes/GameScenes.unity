@@ -581,7 +581,7 @@ GameObject:
   - component: {fileID: 189291336}
   - component: {fileID: 189291335}
   - component: {fileID: 189291334}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Button (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -684,8 +684,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -3633369850452614873, guid: ffb1e50d7c4c5a141a91f16ad5a44c7e, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1651,7 +1651,7 @@ GameObject:
   - component: {fileID: 403997582}
   - component: {fileID: 403997584}
   - component: {fileID: 403997583}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1710,7 +1710,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: No
+  m_Text: 
 --- !u!222 &403997584
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1731,7 +1731,7 @@ GameObject:
   - component: {fileID: 429260892}
   - component: {fileID: 429260891}
   - component: {fileID: 429260890}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Resume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1956,7 +1956,7 @@ GameObject:
   - component: {fileID: 455730669}
   - component: {fileID: 455730668}
   - component: {fileID: 455730667}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Pause Menu
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2174,7 +2174,7 @@ GameObject:
   - component: {fileID: 586484611}
   - component: {fileID: 586484613}
   - component: {fileID: 586484612}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2233,7 +2233,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Yes
+  m_Text: 
 --- !u!222 &586484613
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2894,7 +2894,7 @@ GameObject:
   - component: {fileID: 930920780}
   - component: {fileID: 930920782}
   - component: {fileID: 930920781}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3239,7 +3239,7 @@ GameObject:
   - component: {fileID: 1055019890}
   - component: {fileID: 1055019889}
   - component: {fileID: 1055019888}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Button (Legacy) (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3342,8 +3342,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -8623433980866049160, guid: c566cf56e60109c4a894da40fc84ef91, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -8551,7 +8551,7 @@ GameObject:
   - component: {fileID: 1363343185}
   - component: {fileID: 1363343184}
   - component: {fileID: 1363343183}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: ExitConfirm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8578,8 +8578,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -2809865079672243383, guid: d7461b1867b3a2949a338b2ac163dad1, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -8942,7 +8942,7 @@ GameObject:
   - component: {fileID: 1604875365}
   - component: {fileID: 1604875367}
   - component: {fileID: 1604875366}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Resume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9253,7 +9253,7 @@ GameObject:
   - component: {fileID: 1679602677}
   - component: {fileID: 1679602679}
   - component: {fileID: 1679602678}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10940,7 +10940,7 @@ GameObject:
   - component: {fileID: 2118845302}
   - component: {fileID: 2118845301}
   - component: {fileID: 2118845300}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Exit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
