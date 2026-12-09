@@ -23,7 +23,7 @@ public class PlayerController : MonoBehaviour
     private float leftDirection = -1f;
     private float rightDirection = 1f;
     public float speed = 0f;//speed for player
-    private float snapMovementSpeed = 10f;
+    private float snapMovementSpeed = 9f;
     public float knockbackForce = 8f;
     public bool knockedBack = false;
     public float jumpH = 5f;//jump high
@@ -85,6 +85,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        
         //all show the text on hud
         HealthText.text = "Health : " + MaxHealth;
 
@@ -98,21 +99,22 @@ public class PlayerController : MonoBehaviour
 
         if (Input.GetKey(KeyCode.RightArrow))
         {
-            speed += snapMovementSpeed * Time.deltaTime;
-            if (speed >= 5f){
-                speed = 5f;
-            }
+
+            rb.linearVelocityX = 1f;
+            speed += rb.linearVelocityX * snapMovementSpeed * Time.deltaTime;
+            SpeedCheck(5f);
         }
         
-        if (Input.GetKey(KeyCode.LeftArrow)){
-            speed += snapMovementSpeed * Time.deltaTime;
-            if (speed >= 5f){
-                speed = 5f;
-            }
+        if (Input.GetKey(KeyCode.LeftArrow))
+        {
+            rb.linearVelocityX = 1f;
+            speed += rb.linearVelocityX * snapMovementSpeed * Time.deltaTime;
+            SpeedCheck(5f);
         }
 
         if (dirx == 0){
             speed = 0f;
+            rb.linearVelocityX = speed;
         }
 
         if (Mode == CM.Base)//Checks if player is in no forms, then changes values accordingly
@@ -301,6 +303,14 @@ public class PlayerController : MonoBehaviour
         CurrentHealth = Mathf.Clamp(CurrentHealth + delat, 0, MaxHealth);
 
         HealthBar.fillAmount = CurrentHealth / MaxHealth;
+    }
+
+    void SpeedCheck(float speedMax)
+    {
+        if (speed >= speedMax)
+        {
+            speed = speedMax;
+        }
     }
     public void SetMode(CM m)//Function to change the player's form.
     {

@@ -1564,6 +1564,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 512751858243712454, guid: 96c198ec68511284e91d4ed410bee179, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 6200000, guid: 68733e95e6d83da44b56cc0a64520408, type: 2}
     - target: {fileID: 1649814377549421708, guid: 96c198ec68511284e91d4ed410bee179, type: 3}
       propertyPath: m_Name
       value: Ground (4)
@@ -8817,7 +8821,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 68733e95e6d83da44b56cc0a64520408, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -11325,6 +11329,10 @@ PrefabInstance:
     - target: {fileID: 5087317388295837105, guid: aada99eb02fb6ae4b949c94c6c632e0a, type: 3}
       propertyPath: m_Offset.y
       value: 0.15223044
+      objectReference: {fileID: 0}
+    - target: {fileID: 5557120815701303413, guid: aada99eb02fb6ae4b949c94c6c632e0a, type: 3}
+      propertyPath: m_Material
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 5557120815701303413, guid: aada99eb02fb6ae4b949c94c6c632e0a, type: 3}
       propertyPath: m_Constraints
